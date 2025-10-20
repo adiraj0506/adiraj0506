@@ -27,13 +27,25 @@ Currently exploring:
 
 ## 🚀 Featured Projects  
 
-### 📚 [Book Web Scraper — Python + SQLite](your-project-link)  
+### 📚 [Book Web Scraper — Python + SQLite](https://github.com/adiraj0506/Advanced-Web-Scrapper-.git)  
 A data science project that scrapes and stores book data (title, author, price, rating) from the web for structured analysis.  
 *Tech:* Python, BeautifulSoup, SQLite  
 
 ### 🩸 [BloodLink — Smart Blood Donation Platform](https://drive.google.com/drive/folders/1bb9F5AzR3VwnA5gQIi4heyasSl8QwdkO?usp=drive_link)
 Hackathon project connecting blood donors, banks, and recipients for faster emergency access to blood.  
 *Tech:* HTML, CSS, JavaScript, Firebase  
+
+### 🗺️ [FRA Atlas — GIS + Web Stack](https://github.com/Rijvangit/FRA-ATLAS-SIH.git)
+A Smart India Hackathon project that visualizes Forest Rights Act claims using interactive maps, OCR pipelines, and government workflow integration. 
+Built for transparency, impact, and scalability.
+Tech: Python, Leaflet.js, OCR, SQLite, HTML/CSS
+
+### 🧠 [Quiz Management System — Python + MySQL](https://github.com/adiraj0506/QuizManagementSystem.git)
+A full-stack application to create, manage, and evaluate quizzes with user authentication, dynamic question sets, and real-time scoring. 
+Designed for educators and trainers to streamline assessments.
+Tech: Python, Flask, MySQL, HTML/CSS
+
+
 ---
 
 ## 🏆 Hackathon Experience  
@@ -43,7 +55,6 @@ Hackathon project connecting blood donors, banks, and recipients for faster emer
 ---
 
 ## 🌍 Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-link)  
 📫 **Email:** adiraj0506@gmail.com  
 
 ---

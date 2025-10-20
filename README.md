@@ -31,7 +31,7 @@ Currently exploring:
 A data science project that scrapes and stores book data (title, author, price, rating) from the web for structured analysis.  
 *Tech:* Python, BeautifulSoup, SQLite  
 
-### 🩸 [BloodLink — Smart Blood Donation Platform](your-hackathon-project-link)  
+### 🩸 [BloodLink — Smart Blood Donation Platform](https://drive.google.com/drive/folders/1bb9F5AzR3VwnA5gQIi4heyasSl8QwdkO?usp=drive_link)
 Hackathon project connecting blood donors, banks, and recipients for faster emergency access to blood.  
 *Tech:* HTML, CSS, JavaScript, Firebase  
 ---
@@ -44,7 +44,6 @@ Hackathon project connecting blood donors, banks, and recipients for faster emer
 
 ## 🌍 Connect With Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-linkedin-link)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](your-github-link)  
 📫 **Email:** adiraj0506@gmail.com  
 
 ---
